@@ -1,130 +1,324 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+    content="Explore the TastyBite menu and discover our delicious pizzas, tacos, cakes, hamburgers, fried chicken and hot dogs.">
+
   <title>TastyBite - Menu</title>
+
+  <!-- Bootstrap CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+  <!-- HEADER -->
   <header>
     <nav class="navbar navbar-expand-lg navbar-dark">
       <div class="container">
-        <a class="navbar-brand logo" href="index.html"><img src="images/Logo.png" alt="Logo TastyBite"></a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+
+        <a class="navbar-brand logo" href="index.html">
+          <img src="images/Logo.png" alt="TastyBite Logo">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav"
+          aria-controls="menuNav" aria-expanded="false" aria-label="Toggle navigation">
+
           <span class="navbar-toggler-icon"></span>
         </button>
+
         <div class="collapse navbar-collapse" id="menuNav">
+
           <ul class="navbar-nav ms-auto nav-links">
-            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
-            <li class="nav-item"><a class="nav-link" href="order.html">Order</a></li>
-            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" href="menu.html" aria-current="page">Menu</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="order.html">Order</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+
           </ul>
+
         </div>
       </div>
     </nav>
   </header>
 
+  <!-- MAIN -->
   <main>
+
+    <!-- MENU SECTION -->
     <section class="menu" id="menu">
+
       <div class="container">
+
         <div class="section-title">
           <h2>Our <span>Menu</span></h2>
           <p>Discover our delicious dishes</p>
         </div>
+
         <div class="row">
-        <div class="col-12 col-md-6 col-lg-4 mb-4">
-          <article class="food-card">
-            <img src="images/pizza.jpeg" alt="Pizza">
-            <div class="food-info">
-              <h3>Pizza</h3>
-              <p>Delicious pizza with fresh ingredients and cheese.</p>
-              <h4>$12.00</h4>
-              <a href="order.html?food=Pizza" class="btn btn-gold">Order Now</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-12 col-md-6 col-lg-4 mb-4">
-          <article class="food-card">
-            <img src="images/tacos.jpeg" alt="Tacos">
-            <div class="food-info">
-              <h3>Tacos</h3>
-              <p>Tasty tacos filled with delicious ingredients.</p>
-              <h4>$10.00</h4>
-              <a href="order.html?food=Tacos" class="btn btn-gold">Order Now</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-12 col-md-6 col-lg-4 mb-4">
-          <article class="food-card">
-            <img src="images/cake.jpeg" alt="Cake">
-            <div class="food-info">
-              <h3>Cake</h3>
-              <p>Sweet chocolate cake with a delicious taste.</p>
-              <h4>$8.00</h4>
-              <a href="order.html?food=Cake" class="btn btn-gold">Order Now</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-12 col-md-6 col-lg-4 mb-4">
-          <article class="food-card">
-            <img src="images/hamburger.jpeg" alt="Hamburger">
-            <div class="food-info">
-              <h3>Hamburger</h3>
-              <p>Juicy burger with cheese and fresh vegetables.</p>
-              <h4>$9.00</h4>
-              <a href="order.html?food=Hamburger" class="btn btn-gold">Order Now</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-12 col-md-6 col-lg-4 mb-4">
-          <article class="food-card">
-            <img src="images/fried-chicken.jpeg" alt="Fried Chicken">
-            <div class="food-info">
-              <h3>Fried Chicken</h3>
-              <p>Crispy chicken with a golden and crunchy coating.</p>
-              <h4>$11.00</h4>
-              <a href="order.html?food=Fried%20Chicken" class="btn btn-gold">Order Now</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-12 col-md-6 col-lg-4 mb-4">
-          <article class="food-card">
-            <img src="images/hot-dog.jpeg" alt="Hot Dog">
-            <div class="food-info">
-              <h3>Hot Dog</h3>
-              <p>Delicious hot dog with ketchup and mustard.</p>
-              <h4>$7.00</h4>
-              <a href="order.html?food=Hot%20Dog" class="btn btn-gold">Order Now</a>
-            </div>
-          </article>
-        </div>
+
+          <!-- PIZZA -->
+          <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <article class="food-card">
+
+              <button class="heart-icon" type="button" aria-label="Add Pizza to favorites" aria-pressed="false">
+                ♥
+              </button>
+
+              <img src="images/pizza.jpeg" alt="Freshly prepared pizza">
+
+              <div class="food-info">
+                <h3>Pizza</h3>
+
+                <p>
+                  Delicious pizza with fresh ingredients and cheese.
+                </p>
+
+                <h4>$12.00</h4>
+
+                <a href="order.html?food=Pizza" class="btn btn-gold">
+                  Order Now
+                </a>
+              </div>
+
+            </article>
+          </div>
+
+          <!-- TACOS -->
+          <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <article class="food-card">
+
+              <button class="heart-icon" type="button" aria-label="Add Tacos to favorites" aria-pressed="false">
+                ♥
+              </button>
+
+              <img src="images/tacos.jpeg" alt="Delicious tacos">
+
+              <div class="food-info">
+                <h3>Tacos</h3>
+
+                <p>
+                  Tasty tacos filled with delicious ingredients.
+                </p>
+
+                <h4>$10.00</h4>
+
+                <a href="order.html?food=Tacos" class="btn btn-gold">
+                  Order Now
+                </a>
+              </div>
+
+            </article>
+          </div>
+
+          <!-- CAKE -->
+          <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <article class="food-card">
+
+              <button class="heart-icon" type="button" aria-label="Add Cake to favorites" aria-pressed="false">
+                ♥
+              </button>
+
+              <img src="images/cake.jpeg" alt="Chocolate cake">
+
+              <div class="food-info">
+                <h3>Cake</h3>
+
+                <p>
+                  Sweet chocolate cake with a delicious taste.
+                </p>
+
+                <h4>$8.00</h4>
+
+                <a href="order.html?food=Cake" class="btn btn-gold">
+                  Order Now
+                </a>
+              </div>
+
+            </article>
+          </div>
+
+          <!-- HAMBURGER -->
+          <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <article class="food-card">
+
+              <button class="heart-icon" type="button" aria-label="Add Hamburger to favorites" aria-pressed="false">
+                ♥
+              </button>
+
+              <img src="images/hamburger.jpeg" alt="Juicy hamburger">
+
+              <div class="food-info">
+                <h3>Hamburger</h3>
+
+                <p>
+                  Juicy burger with cheese and fresh vegetables.
+                </p>
+
+                <h4>$9.00</h4>
+
+                <a href="order.html?food=Hamburger" class="btn btn-gold">
+                  Order Now
+                </a>
+              </div>
+
+            </article>
+          </div>
+
+          <!-- FRIED CHICKEN -->
+          <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <article class="food-card">
+
+              <button class="heart-icon" type="button" aria-label="Add Fried Chicken to favorites" aria-pressed="false">
+                ♥
+              </button>
+
+              <img src="images/fried-chicken.jpeg" alt="Crispy fried chicken">
+
+              <div class="food-info">
+                <h3>Fried Chicken</h3>
+
+                <p>
+                  Crispy chicken with a golden and crunchy coating.
+                </p>
+
+                <h4>$11.00</h4>
+
+                <a href="order.html?food=Fried%20Chicken" class="btn btn-gold">
+                  Order Now
+                </a>
+              </div>
+
+            </article>
+          </div>
+
+          <!-- HOT DOG -->
+          <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <article class="food-card">
+
+              <button class="heart-icon" type="button" aria-label="Add Hot Dog to favorites" aria-pressed="false">
+                ♥
+              </button>
+
+              <img src="images/hot-dog.jpeg" alt="Delicious hot dog">
+
+              <div class="food-info">
+                <h3>Hot Dog</h3>
+
+                <p>
+                  Delicious hot dog with ketchup and mustard.
+                </p>
+
+                <h4>$7.00</h4>
+
+                <a href="order.html?food=Hot%20Dog" class="btn btn-gold">
+                  Order Now
+                </a>
+              </div>
+
+            </article>
+          </div>
+
         </div>
       </div>
     </section>
+
   </main>
+
+  <!-- FOOTER -->
   <footer>
+
     <div class="container footer-content">
+
       <div class="footer-logo">
         <h2>Tasty<span>Bite</span></h2>
         <p>Good Food, Good Mood!</p>
       </div>
+
       <div class="contact-info">
         <h3>Contact</h3>
-        <a href="tel:+21629023776">&#128222; 29023776</a>
-        <a href="contact.html">Contact page</a>
+
+        <a href="tel:+21629023776">
+          &#128222; 29023776
+        </a>
+
+        <a href="contact.html">
+          Contact page
+        </a>
       </div>
+
       <div class="social">
         <h3>Follow Us</h3>
-        <a href="https://facebook.com" target="_blank">Facebook</a>
-        <a href="https://instagram.com" target="_blank">Instagram</a>
-        <a href="https://tiktok.com" target="_blank">TikTok</a>
+
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+          Facebook
+        </a>
+
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+          Instagram
+        </a>
+
+        <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer">
+          TikTok
+        </a>
       </div>
+
     </div>
-    <p class="copyright">&copy; 2026 TastyBite. All Rights Reserved.</p>
+
+    <p class="copyright">
+      &copy; 2026 TastyBite. All Rights Reserved.
+    </p>
+
   </footer>
+
+  <!-- FAVORITE HEART JAVASCRIPT -->
+  <script>
+    const hearts = document.querySelectorAll(".heart-icon");
+
+    hearts.forEach(function (heart) {
+
+      heart.addEventListener("click", function () {
+
+        heart.classList.toggle("active");
+
+        const isActive = heart.classList.contains("active");
+
+        heart.setAttribute("aria-pressed", isActive);
+
+        heart.setAttribute(
+          "aria-label",
+          isActive
+            ? "Remove from favorites"
+            : "Add to favorites"
+        );
+
+      });
+
+    });
+  </script>
+
+  <!-- Bootstrap JavaScript -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
+
 </html>

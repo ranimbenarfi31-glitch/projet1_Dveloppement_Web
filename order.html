@@ -1,139 +1,220 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Complete your TastyBite food order quickly and easily.">
+
   <title>TastyBite - Order</title>
+
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+  <!-- HEADER -->
   <header>
     <nav class="navbar navbar-expand-lg navbar-dark">
       <div class="container">
-        <a class="navbar-brand logo" href="index.html"><img src="images/logo.png" alt="Logo TastyBite"></a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+
+        <a class="navbar-brand logo" href="index.html">
+          <img src="images/logo.png" alt="TastyBite Logo">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav"
+          aria-controls="menuNav" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
+
         <div class="collapse navbar-collapse" id="menuNav">
           <ul class="navbar-nav ms-auto nav-links">
             <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
             <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
-            <li class="nav-item"><a class="nav-link" href="order.html">Order</a></li>
+            <li class="nav-item"><a class="nav-link active" href="order.html" aria-current="page">Order</a></li>
             <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
           </ul>
         </div>
+
       </div>
     </nav>
   </header>
 
+  <!-- MAIN -->
   <main>
     <section class="order">
+
       <div class="section-title">
         <h2>Complete Your <span>Order</span></h2>
         <p>Fill in your information below</p>
       </div>
 
+      <!-- ORDER FORM -->
       <form id="orderForm">
+
         <label for="firstName">First Name</label>
-        <input type="text" id="firstName" name="firstName" placeholder="First Name" required>
+        <input type="text" id="firstName" name="firstName" placeholder="First Name" autocomplete="given-name" required>
 
         <label for="lastName">Last Name</label>
-        <input type="text" id="lastName" name="lastName" placeholder="Last Name" required>
+        <input type="text" id="lastName" name="lastName" placeholder="Last Name" autocomplete="family-name" required>
 
         <label for="email">Email</label>
-        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+        <input type="email" id="email" name="email" placeholder="example@email.com" autocomplete="email" required>
 
         <label for="phone">Phone</label>
-        <input type="tel" id="phone" name="phone" placeholder="XX XXX XXX" required>
+        <input type="tel" id="phone" name="phone" placeholder="XX XXX XXX" autocomplete="tel" required>
 
         <label for="foodSelect">Choose Your Food</label>
         <select id="foodSelect" name="food" required>
           <option value="">Select Food</option>
-            <option value="Pizza">Pizza - $12</option>
-            <option value="Tacos">Tacos - $10</option>
-            <option value="Cake">Cake - $8</option>
-            <option value="Hamburger">Hamburger - $9</option>
-            <option value="Fried Chicken">Fried Chicken - $11</option>
-            <option value="Hot Dog">Hot Dog - $7</option>
+          <option value="Pizza">Pizza - $12</option>
+          <option value="Tacos">Tacos - $10</option>
+          <option value="Cake">Cake - $8</option>
+          <option value="Hamburger">Hamburger - $9</option>
+          <option value="Fried Chicken">Fried Chicken - $11</option>
+          <option value="Hot Dog">Hot Dog - $7</option>
         </select>
 
         <label for="quantity">Quantity</label>
         <input type="number" id="quantity" name="quantity" min="1" max="20" value="1" required>
 
-        <p class="group-title">Receiving mode</p>
+        <!-- RECEIVING MODE -->
+        <p class="group-title">Receiving Mode</p>
+
         <div class="choices">
-          <label class="choice"><input type="radio" name="mode" value="delivery" checked> Delivery</label>
-          <label class="choice"><input type="radio" name="mode" value="pickup"> Pickup</label>
+          <label class="choice">
+            <input type="radio" name="mode" value="delivery" checked>
+            Delivery
+          </label>
+
+          <label class="choice">
+            <input type="radio" name="mode" value="pickup">
+            Pickup
+          </label>
         </div>
 
+        <!-- DELIVERY INFORMATION -->
         <div id="deliveryBox">
+
           <label for="address">Address</label>
-          <input type="text" id="address" name="address" placeholder="Your Address" required>
+          <input type="text" id="address" name="address" placeholder="Your Address" autocomplete="street-address"
+            required>
+
           <label for="city">City</label>
-          <input type="text" id="city" name="city" placeholder="Your City" required>
+          <input type="text" id="city" name="city" placeholder="Your City" autocomplete="address-level2" required>
+
         </div>
 
+        <!-- EXTRAS -->
         <p class="group-title">Extras</p>
-        <label class="choice"><input type="checkbox" id="drink" name="extras" value="drink"> Add a drink (+$2.00 per item)</label>
 
+        <label class="choice" for="drink">
+          <input type="checkbox" id="drink" name="extras" value="drink">
+          Add a drink (+$2.00 per item)
+        </label>
+
+        <!-- NOTES -->
         <label for="notes">Additional Notes</label>
         <textarea id="notes" name="notes" rows="4" placeholder="Additional Notes"></textarea>
 
-        <label class="choice">
-          <input type="checkbox" id="terms" required> I accept the
-          <a href="#" data-bs-toggle="modal" data-bs-target="#termsModal">conditions</a>.
+        <!-- TERMS -->
+        <label class="choice" for="terms">
+          <input type="checkbox" id="terms" name="terms" required>
+          I accept the
+          <a href="#termsModal" data-bs-toggle="modal" data-bs-target="#termsModal">
+            conditions
+          </a>.
         </label>
 
-        <h3 id="totalPrice">Total: $0.00</h3>
+        <!-- TOTAL -->
+        <h3 id="totalPrice" aria-live="polite">Total: $0.00</h3>
 
+        <!-- BUTTONS -->
         <div class="d-flex justify-content-between">
-          <button type="reset" class="btn btn-outline-light">Reset</button>
-          <button type="submit" class="btn btn-gold">CONFIRM ORDER</button>
+          <button type="reset" class="btn btn-outline-light">
+            Reset
+          </button>
+
+          <button type="submit" class="btn btn-gold">
+            CONFIRM ORDER
+          </button>
         </div>
+
       </form>
 
-      <div id="message" class="mt-4"></div>
-      <h3 class="group-title">My orders</h3>
+      <!-- MESSAGE -->
+      <div id="message" class="mt-4" role="status" aria-live="polite"></div>
+
+      <!-- ORDER LIST -->
+      <h3 class="group-title">My Orders</h3>
       <ul id="orderList" class="order-list"></ul>
+
     </section>
   </main>
 
-  <div class="modal fade" id="termsModal" tabindex="-1">
+  <!-- CONDITIONS MODAL -->
+  <div class="modal fade" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
+
     <div class="modal-dialog">
       <div class="modal-content text-dark">
+
         <div class="modal-header">
-          <h5 class="modal-title">Conditions</h5>
-          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          <h5 class="modal-title" id="termsModalLabel">Conditions</h5>
+
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+          </button>
         </div>
-        <div class="modal-body">Orders are prepared with fresh ingredients. Please check your information before confirming.</div>
+
+        <div class="modal-body">
+          Orders are prepared with fresh ingredients.
+          Please check your information before confirming.
+        </div>
+
         <div class="modal-footer">
-          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+            Close
+          </button>
         </div>
+
       </div>
     </div>
   </div>
+
+  <!-- FOOTER -->
   <footer>
     <div class="container footer-content">
+
       <div class="footer-logo">
         <h2>Tasty<span>Bite</span></h2>
         <p>Good Food, Good Mood!</p>
       </div>
+
       <div class="contact-info">
         <h3>Contact</h3>
-        <a href="tel:+21629023776">&#128222; 29023776</a>
-        <a href="contact.html">Contact page</a>
+        <a href="tel:+21629023776">☎ 29023776</a>
+        <a href="contact.html">Contact Page</a>
       </div>
+
       <div class="social">
         <h3>Follow Us</h3>
-        <a href="https://facebook.com" target="_blank">Facebook</a>
-        <a href="https://instagram.com" target="_blank">Instagram</a>
-        <a href="https://tiktok.com" target="_blank">TikTok</a>
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
       </div>
+
     </div>
-    <p class="copyright">&copy; 2026 TastyBite. All Rights Reserved.</p>
+
+    <p class="copyright">
+      &copy; 2026 TastyBite. All Rights Reserved.
+    </p>
   </footer>
+
+  <!-- SCRIPTS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="order.js"></script>
+
 </body>
+
 </html>
