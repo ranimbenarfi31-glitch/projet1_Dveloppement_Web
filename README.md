@@ -1,4 +1,4 @@
-# <h1 align="center">
+<h1 align="center">
   <span style="color: red;">TastyBite 🍔</span>
 </h1>
 
