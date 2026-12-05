@@ -1,4 +1,6 @@
-# TastyBite 🍔
+# <h1 align="center">
+  <span style="color: red;">TastyBite 🍔</span>
+</h1>
 
 ## Description
 
@@ -46,7 +48,3 @@ the menu and order food online.
 ## GitHub Repository
 
 [View Project](https://github.com/ranimbenarfi31-glitch/projet1_Dveloppement_Web.git)
-
-<p align="center">
-  <strong>TastyBite</strong>
-</p>
