@@ -36,3 +36,13 @@ the menu and order food online.
 ## Screenshots
 
 ![TastyBite Homepage](images/home.png)
+
+## Author
+
+- Name: Ranim Ben Arfi
+- Project: TastyBite
+- Field: Computer Science
+
+## GitHub Repository
+
+[View Project](https://github.com/ranimbenarfi31-glitch/projet1_Dveloppement_Web.git)
