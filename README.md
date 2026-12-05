@@ -46,3 +46,7 @@ the menu and order food online.
 ## GitHub Repository
 
 [View Project](https://github.com/ranimbenarfi31-glitch/projet1_Dveloppement_Web.git)
+
+<p align="center">
+  <strong>TastyBite</strong>
+</p>
