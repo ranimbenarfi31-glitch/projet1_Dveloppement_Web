@@ -1,7 +1,6 @@
-<h1 align="center" >
-  <span style="color: red;">TastyBite 🍔</span>
+<h1 align="center">
+  <span style="color:red;">TastyBite 🍔</span>
 </h1>
-
 ## Description
 
 TastyBite is a restaurant website
